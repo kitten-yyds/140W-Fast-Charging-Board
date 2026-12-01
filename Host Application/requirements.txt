@@ -1,0 +1,3 @@
+# 140w_fast_charging_web.py 运行依赖（其余均为 Python 标准库）
+# 安装：pip install -r requirements.txt
+pyserial>=3.5
